@@ -2,6 +2,14 @@
 
 Welcome to my AI portfolio.
 
+# AI Portfolio
+
+Hi, I'm Ove,
+
+I'm a Customer Success Manager and Cloud Solution Architect with 8+ years of enterprise experience at Microsoft. Outside of work, I build AI-powered applications that solve practical problems through automation, cloud technologies, and large language models.
+
+This repository showcases a selection of those projects. While the source code remains private, I've documented each solution's architecture, technologies, and business value.
+
 This repository showcases AI-powered applications and autonomous agents that I have designed and built to solve real-world problems. While the implementation repositories remain private, this portfolio highlights each project's purpose, architecture, technologies, and business value.
 
 ---
